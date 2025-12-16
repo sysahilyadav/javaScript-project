@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>quote</title>
+    <style>
+       * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #82a6b1;
+  display: flex;
+  justify-content: center;   /* center the div horizontally */
+  align-items: center;       /* center the div vertically */
+}
+
+#box {
+  width: 50vw;
+  height: 40vh;
+  border: 2px solid #726953;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;    /* stack h2, p, button */
+  align-items: center;       /* center h2 & p horizontally */
+  padding: 20px;
+}
+
+h2 {
+  margin-top: 20px;
+}
+
+p {
+  margin-top: 40px;
+  text-align: center;
+  width: 35vw;
+  padding: 10px;
+  font-size:20px;
+  font-family: 'Times New Roman', Times, serif;
+  border: 2px solid rgb(14, 20, 54);
+  border-radius: 10px;
+  background-color: darkolivegreen;
+  color: white;
+}
+
+button {
+  margin-top: auto;          /* pushes button to bottom */
+  align-self: center;        /* centers button horizontally */
+  padding: 10px 20px;
+  border: 2px solid green ;
+  border-radius: 10px;
+}
+
+    </style>
+</head>
+<body>
+    <div id="box">
+        <h2 id="heading">Get Inspired </h2>
+        <p id="quote">LOVE IS NOTHING WITHOUT CARE </p>
+        <button onclick="quoteChanger()">change quote</button>
+    </div>
+    <script src="first.js"></script>
+</body>
+</html>
